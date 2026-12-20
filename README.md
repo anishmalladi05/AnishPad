@@ -6,6 +6,10 @@ My first macropad only had four keys, and I couldn't get the rotary encoder work
 
 It runs CircuitPython on a Seeed Studio XIAO RP2040 and connects over USB-C. The shortcuts are set up for macOS but are easy to change for Windows.
 
+![AnishPad exploded render with all electronics](images/AnishPad%20Render.webp)
+
+*Render of the full CAD assembly: case, PCB, XIAO RP2040, switches, encoder, OLED and keycaps.*
+
 ## Features
 
 - 5 MX switches and an EC11 rotary encoder with push button
