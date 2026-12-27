@@ -67,6 +67,20 @@ All wiring is on the PCB. This is what `code.py` expects:
 - `AnishPad CAD/AnishPad Electronics.step` - STEP of the populated PCB, exported from KiCad: XIAO RP2040, five MX switches, EC11 encoder and OLED
 - `AnishPad CAD/*.step`, `*.stl` - case top, case bottom, keycap and key aligners
 
+Full assembly in Fusion 360, with the PCB, XIAO, OLED, switches and encoder in place:
+
+<img width="500" alt="AnishPad full CAD assembly" src="https://cdn.hackclub.com/019fee10-8f70-7ca9-990a-fc1dfe614bdf/Screenshot%202026-08-10%20at%204.22.45%E2%80%AFPM.png" />
+
+## PCB
+
+Schematic:
+
+<img width="650" alt="AnishPad schematic" src="https://cdn.hackclub.com/019fa1a3-06f6-7267-b0e8-58c519827cb8/Screenshot%202026-07-26%20at%208.33.11%E2%80%AFPM.png" />
+
+Routing:
+
+<img width="500" alt="AnishPad PCB routing" src="https://cdn.hackclub.com/019fa1a3-12af-76bd-ab29-1d97d6229dd2/Screenshot%202026-07-26%20at%208.32.45%E2%80%AFPM.png" />
+
 ## Files
 
 - `PCB files/` - KiCad schematic and PCB, plus `Gerber.ZIP` for ordering
