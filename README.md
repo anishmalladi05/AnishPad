@@ -63,8 +63,8 @@ All wiring is on the PCB. This is what `code.py` expects:
 
 ## CAD
 
-- `AnishPad CAD/AnishPad Full Assembly.step` - full assembly: case, PCB, XIAO, all five switches, encoder, OLED and keycaps, with every component placed from the KiCad layout
-- `AnishPad CAD/AnishPad Final.f3d` - Fusion 360 source for the case
+- `AnishPad CAD/AnishPad Final.f3d` - full Fusion 360 assembly with all of the electronics: case, PCB, XIAO RP2040, switches, EC11 encoder, OLED, screws and keycaps
+- `AnishPad CAD/AnishPad Electronics.step` - STEP of the populated PCB, exported from KiCad: XIAO RP2040, five MX switches, EC11 encoder and OLED
 - `AnishPad CAD/*.step`, `*.stl` - case top, case bottom, keycap and key aligners
 
 ## Files
